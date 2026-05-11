@@ -88,14 +88,13 @@
         .card-header {
             position: relative;
             margin-bottom: 20px;
-            padding-left: 15px; /* Espacio para el texto lateral */
-            padding-bottom: 15px; /* Espacio antes de la línea divisoria */
+            padding-left: 15px; 
+            padding-bottom: 15px; 
             text-align: left; 
             
-            /* NUEVO: Altura mínima para igualar el espacio que ocupa el título de 2 líneas */
             min-height: 85px; 
             display: flex; 
-            align-items: flex-end; /* Ancla el texto a la parte inferior, justo sobre la línea */
+            align-items: flex-end; 
         }
 
         /* Línea divisoria que va de extremo a extremo */
@@ -103,8 +102,8 @@
             content: '';
             position: absolute;
             bottom: 0;
-            left: -25px; /* Compensa el padding de 25px del article */
-            right: -25px; /* Compensa el padding de 25px del article */
+            left: -25px; 
+            right: -25px; 
             height: 1px;
             background: linear-gradient(90deg, rgba(168, 85, 247, 0), rgba(168, 85, 247, 0.6), rgba(0, 198, 255, 0.6), rgba(0, 198, 255, 0));
         }
@@ -131,25 +130,8 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            /* Este filtro oscurece ligeramente la imagen para que los textos superpuestos se lean mejor */
             filter: contrast(110%) brightness(85%);
-        }
-
-        /* Elementos gráficos superpuestos en la imagen */
-        
-        /* Escudo/Badge superior izquierdo */
-        .badge-ia {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: linear-gradient(135deg, #00c6ff, #0072ff);
-            color: #fff;
-            padding: 8px 15px;
-            border-radius: 8px;
-            font-weight: 900;
-            font-size: 1rem;
-            letter-spacing: 1px;
-            box-shadow: 0 4px 10px rgba(0, 114, 255, 0.5);
-            border: 1px solid rgba(255,255,255,0.2);
         }
 
         /* Texto grande de fondo "CLASE I" */
@@ -166,32 +148,13 @@
             letter-spacing: 10px;
         }
 
-        /* Círculo con la R inferior derecho */
-        .circle-r {
-            position: absolute;
-            bottom: 15px;
-            right: 15px;
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(135deg, #a855f7, #6b21a8);
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 1.5rem;
-            font-weight: 900;
-            color: white;
-            box-shadow: 0 4px 15px rgba(168, 85, 247, 0.6);
-            border: 2px solid rgba(255,255,255,0.2);
-        }
-
         /* Responsive */
         @media (max-width: 768px) {
             h1 { font-size: 2rem; }
             .articles-grid { grid-template-columns: 1fr; gap: 30px; }
             .image-container { height: 280px; }
             .class-title { font-size: 1.1rem; }
-            .card-header { min-height: 75px; } /* Ajuste para pantallas pequeñas */
+            .card-header { min-height: 75px; }
         }
     </style>
 </head>
@@ -210,9 +173,7 @@
                 </div>
                 <div class="image-container">
                     <img src="1.png" alt="Clase 1" class="card-image">
-                    <div class="badge-ia">LOG</div>
                     <div class="bg-text">CLASE I</div>
-                    <div class="circle-r">R</div>
                 </div>
             </article>
 
@@ -224,9 +185,7 @@
                 </div>
                 <div class="image-container">
                     <img src="2.png" alt="Clase 2" class="card-image">
-                    <div class="badge-ia">LOG</div>
                     <div class="bg-text">CLASE II</div>
-                    <div class="circle-r">R</div>
                 </div>
             </article>
 
@@ -238,9 +197,7 @@
                 </div>
                 <div class="image-container">
                     <img src="3.png" alt="Clase 3" class="card-image">
-                    <div class="badge-ia">LOG</div>
                     <div class="bg-text">CLASE III</div>
-                    <div class="circle-r">R</div>
                 </div>
             </article>
 
@@ -252,9 +209,7 @@
                 </div>
                 <div class="image-container">
                     <img src="4.png" alt="Clase 4" class="card-image">
-                    <div class="badge-ia">LOG</div>
                     <div class="bg-text">CLASE IV</div>
-                    <div class="circle-r">R</div>
                 </div>
             </article>
 
